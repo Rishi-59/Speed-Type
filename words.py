@@ -1,0 +1,97 @@
+words = [
+    "a", "able", "about", "above", "accept", "across", "act", "action",
+    "actually", "add", "after", "again", "against", "age", "ago", "air",
+    "all", "allow", "almost", "alone", "along", "already", "also", "always",
+    "am", "among", "an", "and", "animal", "another", "answer", "any",
+    "anyone", "anything", "appear", "apply", "area", "around", "arrive",
+    "art", "as", "ask", "at", "away", "back", "bad", "bag", "ball",
+    "bank", "base", "basic", "be", "beat", "beautiful", "because", "become",
+    "bed", "before", "begin", "behind", "believe", "best", "better", "between",
+    "big", "bird", "black", "block", "blood", "blue", "body", "book",
+    "both", "box", "boy", "break", "bring", "brother", "build", "building",
+    "business", "but", "buy", "by", "call", "camera", "can", "car",
+    "care", "carry", "case", "catch", "cause", "center", "certain", "change",
+    "check", "child", "city", "class", "clean", "clear", "close", "club",
+    "come", "common", "company", "complete", "computer", "consider",
+    "continue", "control", "cook", "cool", "copy", "corner", "correct",
+    "cost", "could", "country", "course", "create", "cut", "dark", "data",
+    "day", "dead", "deal", "decide", "deep", "develop", "development",
+    "did", "different", "do", "does", "dog", "door", "down", "draw",
+    "dream", "drive", "during", "each", "early", "easy", "eat", "education",
+    "effect", "else", "end", "enough", "even", "ever", "every", "everyone",
+    "everything", "example", "experience", "eye", "face", "fact", "family",
+    "far", "fast", "father", "feel", "few", "field", "find", "fine",
+    "fire", "first", "fish", "five", "follow", "food", "for", "form",
+    "four", "free", "friend", "from", "front", "full", "game", "garden",
+    "gave", "general", "get", "girl", "give", "go", "good", "great",
+    "green", "group", "grow", "guess", " had", "half", "hand", "happen",
+    "happy", "hard", "have", "he", "head", "hear", "heart", "help",
+    "her", "here", "high", "him", "his", "home", "hope", "hot", "hour",
+    "house", "how", "however", "idea", "if", "important", "in", "include",
+    "information", "inside", "instead", "interest", "into", "is", "it",
+    "its", "job", "just", "keep", "key", "kind", "know", "large", "last",
+    "late", "later", "learn", "least", "leave", "left", "let", "letter",
+    "life", "light", "like", "line", "list", "little", "live", "long",
+    "look", "love", "low", "machine", "made", "main", "make", "man",
+    "many", "market", "may", "me", "mean", "meet", "member", "might",
+    "mind", "minute", "money", "month", "more", "morning", "most", "mother",
+    "move", "much", "music", "must", "my", "name", "near", "need", "never",
+    "new", "next", "night", "no", "not", "nothing", "now", "number",
+    "of", "off", "often", "oh", "old", "on", "once", "one", "only", "open",
+    "or", "order", "other", "our", "out", "over", "own", "page", "paper",
+    "parent", "part", "party", "people", "perhaps", "person", "phone",
+    "place", "plan", "play", "point", "power", "practice", "prepare",
+    "present", "pretty", "problem", "program", "programming", "project",
+    "provide", "public", "put", "question", "quick", "quite", "read",
+    "ready", "real", "really", "reason", "red", "remember", "right",
+    "room", "run", "same", "save", "say", "school", "science", "second",
+    "see", "seem", "set", "several", "she", "should", "show", "side",
+    "simple", "since", "six", "small", "so", "some", "someone", "something",
+    "sometimes", "song", "soon", "sound", "space", "speak", "special",
+    "start", "state", "stay", "step", "still", "stop", "story", "study",
+    "such", "sure", "system", "table", "take", "talk", "team", "tell",
+    "than", "thank", "that", "the", "their", "them", "then", "there",
+    "these", "they", "thing", "think", "this", "those", "though", "three",
+    "through", "time", "to", "today", "together", "too", "took", "top",
+    "town", "tree", "true", "try", "turn", "two", "under", "understand",
+    "until", "up", "us", "use", "usually", "very", "video", "view",
+    "voice", "wait", "walk", "want", "war", "watch", "water", "way",
+    "we", "week", "well", "went", "were", "what", "when", "where",
+    "whether", "which", "while", "white", "who", "whole", "why", "will",
+    "with", "without", "woman", "word", "work", "world", "would", "write",
+    "year", "yes", "yet", "you", "young", "your"
+]
+
+# Technology / programming words
+tech_words = [
+    "algorithm", "app", "application", "array", "backend", "browser",
+    "button", "code", "coding", "command", "database", "debug", "design",
+    "developer", "digital", "download", "email", "error", "file", "folder",
+    "function", "github", "hardware", "internet", "keyboard", "language",
+    "laptop", "library", "link", "logic", "network", "online", "output",
+    "package", "password", "platform", "python", "screen", "script",
+    "server", "software", "source", "storage", "task", "technology",
+    "terminal", "test", "testing", "text", "tool", "user", "website",
+    "window", "workstation"
+]
+
+# Everyday words
+everyday_words = [
+    "apple", "breakfast", "coffee", "dinner", "drink", "family", "friend",
+    "fruit", "glass", "kitchen", "lunch", "meal", "milk", "office",
+    "park", "phone", "picture", "rain", "road", "shopping", "street",
+    "summer", "tea", "travel", "weather", "window", "winter", "world"
+]
+
+# Slightly more challenging but still natural
+challenge_words = [
+    "ability", "activity", "additional", "address", "advice", "afternoon",
+    "available", "average", "beautiful", "behavior", "challenge", "choice",
+    "communication", "community", "complete", "connection", "creative",
+    "decision", "difference", "direction", "discover", "environment",
+    "especially", "excellent", "future", "important", "knowledge",
+    "language", "message", "necessary", "opportunity", "performance",
+    "possible", "professional", "quality", "relationship", "remember",
+    "research", "result", "similar", "solution", "support", "successful",
+    "suggest", "training", "understanding", "various", "version"
+]
